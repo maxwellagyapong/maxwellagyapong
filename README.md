@@ -1,5 +1,5 @@
 ## 👋🏾 Hey, I'm Maxwell Agyapong - Backend & AI/ML Engineer from Ghana 🇬🇭
-Building at the intersection of AI and distributed systems. 
+Building at the intersection of AI, distributed systems and web3. 
 Currently working on real-time on-chain risk intelligence — LightGBM classifiers, LLM sentiment scoring, and rug-pull detection across 15+ chains.
 
 Previously scaled IoT backends to 2.5M+ devices and trading engines to 100K+ trx/sec.
