@@ -2,7 +2,7 @@
 Building at the intersection of AI, distributed systems and web3. 
 Currently working on real-time on-chain risk intelligence — LightGBM classifiers, LLM sentiment scoring, and rug-pull detection across 15+ chains.
 
-Creator of validscout.io and mintoshi.io
+Creator of https://www.validscout.io and https://www.mintoshi.io
 
 Previously scaled IoT backends to 2.5M+ devices and trading engines to 100K+ trx/sec.
 
